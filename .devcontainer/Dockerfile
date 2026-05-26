@@ -13,9 +13,9 @@ RUN apt-get update && apt-get install -y \
 # Set the working directory
 WORKDIR /workspace
 
-# Optional: Copy existing requirements.txt if you have one
-# COPY requirements.txt .
-# RUN pip install --no-cache-dir -r requirements.txt
+#Optional: Copy existing requirements.txt if you have one
+#COPY requirements.txt .
+#RUN pip install --no-cache-dir -r requirements.txt
 
 # Keep the container running
 CMD ["bash"]

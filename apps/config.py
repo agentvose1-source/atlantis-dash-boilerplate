@@ -1,9 +1,9 @@
 # -*- encoding: utf-8 -*-
-"""
-Copyright (c) 2019 - present AppSeed.us
-"""
 
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 class Config(object):
 
@@ -15,4 +15,7 @@ class Config(object):
     ASSETS_ROOT = os.getenv('ASSETS_ROOT', '/static/assets')
 
     # App Config - the minimal footprint
-    SECRET_KEY = os.getenv('SECRET_KEY', 'S#perS3crEt_9999')
+    SECRET_KEY = os.getenv('SECRET_KEY')
+
+    # MongoDB Configuration
+    MONGO_URI = os.getenv('MONGO_URI')
