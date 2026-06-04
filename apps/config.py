@@ -19,3 +19,5 @@ class Config(object):
 
     # MongoDB Configuration
     MONGO_URI = os.getenv('MONGO_URI')
+    #DASH_THEME = 'Atlantis'
+    DASH_THEME_COLOR = 'dark'
